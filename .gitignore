@@ -1,0 +1,8 @@
+# Local configuration and generated files
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+.venv/
+*.pyc
